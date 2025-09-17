@@ -1,0 +1,478 @@
+/* 东南大学配色方案 */
+:root {
+    --seu-green: #228B22;        /* 东南大学主绿色 */
+    --seu-gold: #FFD700;         /* 东南大学主黄色 */
+    --seu-dark-green: #006400;   /* 深绿色 */
+    --seu-light-green: #90EE90;  /* 浅绿色 */
+    --seu-light-gold: #FFFACD;   /* 浅黄色 */
+    --text-dark: #2C3E50;        /* 深色文字 */
+    --text-light: #34495E;       /* 浅色文字 */
+    --background: #FFFFFF;       /* 背景白色 */
+    --border-light: #E8E8E8;     /* 浅边框 */
+    --shadow: rgba(34, 139, 34, 0.1); /* 绿色阴影 */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', 'SimSun', Arial, sans-serif;
+    line-height: 1.4;
+    color: var(--text-dark);
+    background: var(--background);
+    font-size: 12px;
+}
+
+.container {
+    max-width: 210mm;
+    width: 100%;
+    margin: 0 auto;
+    padding: 15mm;
+    background: var(--background);
+    min-height: 297mm;
+}
+
+/* 头部样式 */
+.header {
+    background: linear-gradient(135deg, var(--seu-green), var(--seu-dark-green));
+    color: white;
+    padding: 12mm 0;
+    margin: -15mm -15mm 8mm -15mm;
+    border-radius: 0;
+}
+
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 15mm;
+    padding: 0 15mm;
+}
+
+.profile-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid var(--seu-gold);
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.basic-info {
+    flex: 1;
+}
+
+.name {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.contact-info {
+    margin-bottom: 8px;
+}
+
+.contact-item {
+    font-size: 11px;
+    margin-bottom: 2px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.objective {
+    background: rgba(255, 215, 0, 0.15);
+    padding: 8px 12px;
+    border-radius: 5px;
+    border-left: 3px solid var(--seu-gold);
+    font-size: 11px;
+    line-height: 1.3;
+}
+
+/* 主要内容区域 */
+.main-content {
+    padding: 0;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 15mm;
+}
+
+.section {
+    margin-bottom: 6mm;
+    padding: 0;
+    background: var(--background);
+    border-radius: 0;
+    box-shadow: none;
+    border-top: 2px solid var(--seu-green);
+    page-break-inside: avoid;
+}
+
+.section-title {
+    color: var(--seu-green);
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 4mm;
+    padding-bottom: 2mm;
+    border-bottom: 1px solid var(--seu-gold);
+    text-transform: uppercase;
+}
+
+/* 教育背景样式 */
+.education-item {
+    margin-bottom: 3mm;
+    padding: 2mm;
+    background: var(--seu-light-gold);
+    border-radius: 3px;
+    border-left: 2px solid var(--seu-green);
+}
+
+.time-period {
+    font-weight: bold;
+    color: var(--seu-green);
+    font-size: 10px;
+    margin-bottom: 1mm;
+}
+
+.institution {
+    font-size: 11px;
+    font-weight: bold;
+    color: var(--text-dark);
+    margin-bottom: 1mm;
+    line-height: 1.2;
+}
+
+.detail {
+    color: var(--text-light);
+    font-size: 9px;
+    line-height: 1.2;
+}
+
+/* 工作经验样式 */
+.experience-item {
+    margin-bottom: 4mm;
+    padding: 3mm;
+    background: var(--seu-light-green);
+    border-radius: 3px;
+    border-left: 2px solid var(--seu-green);
+    page-break-inside: avoid;
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2mm;
+    flex-wrap: wrap;
+}
+
+.job-header h3 {
+    color: var(--seu-green);
+    font-size: 12px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.company {
+    color: var(--seu-dark-green);
+    font-weight: bold;
+    font-size: 10px;
+    margin: 1mm 0;
+}
+
+.period {
+    color: var(--text-dark);
+    font-size: 9px;
+    background: var(--seu-gold);
+    padding: 1mm 2mm;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.job-description {
+    font-size: 9px;
+    line-height: 1.3;
+    color: var(--text-light);
+}
+
+.job-description strong {
+    color: var(--seu-green);
+    font-weight: bold;
+}
+
+/* 技能专长样式 */
+.skill-category {
+    background: var(--seu-light-gold);
+    padding: 2mm;
+    border-radius: 3px;
+    border-top: 2px solid var(--seu-green);
+    margin-bottom: 3mm;
+}
+
+.skill-category h3 {
+    color: var(--seu-green);
+    margin-bottom: 2mm;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2mm;
+}
+
+.skill-tag {
+    background: var(--seu-green);
+    color: white;
+    padding: 1mm 2mm;
+    border-radius: 8px;
+    font-size: 8px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* 证书资质样式 */
+.cert-list {
+    background: var(--seu-light-green);
+    padding: 2mm;
+    border-radius: 3px;
+    border-left: 2px solid var(--seu-green);
+}
+
+.cert-item {
+    font-size: 9px;
+    line-height: 1.4;
+    color: var(--text-dark);
+    margin-bottom: 1mm;
+    padding: 1mm 0;
+    border-bottom: 1px dotted var(--border-light);
+}
+
+.cert-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+/* 自我评价样式 */
+.evaluation-content {
+    background: linear-gradient(135deg, var(--seu-light-gold), var(--seu-light-green));
+    padding: 3mm;
+    border-radius: 3px;
+    border-left: 2px solid var(--seu-green);
+}
+
+.evaluation-content p {
+    font-size: 9px;
+    line-height: 1.4;
+    color: var(--text-dark);
+    margin: 0;
+    text-align: justify;
+}
+
+/* 响应式设计 */
+@media screen {
+    body {
+        background: linear-gradient(135deg, var(--seu-light-gold) 0%, var(--background) 50%, var(--seu-light-green) 100%);
+        min-height: 100vh;
+        font-size: 14px;
+    }
+    
+    .container {
+        margin: 20px auto;
+        padding: 20px;
+        box-shadow: 0 10px 30px var(--shadow);
+        border-radius: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 10mm;
+    }
+    
+    .profile-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 10mm;
+    }
+}
+
+/* 打印样式 */
+@media print {
+    @page {
+        size: A4;
+        margin: 8mm;
+    }
+    
+    * {
+        box-sizing: border-box !important;
+    }
+    
+    body {
+        background: white !important;
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .container {
+        box-shadow: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        min-height: auto !important;
+        max-width: none !important;
+        width: 100% !important;
+    }
+    
+    .header {
+        background: var(--seu-green) !important;
+        color: white !important;
+        -webkit-print-color-adjust: exact !important;
+        color-adjust: exact !important;
+        margin: 0 !important;
+        padding: 4mm !important;
+        page-break-after: avoid !important;
+    }
+    
+    .profile-section {
+        gap: 4mm !important;
+        padding: 0 !important;
+    }
+    
+    .profile-photo {
+        width: 60px !important;
+        height: 60px !important;
+    }
+    
+    .name {
+        font-size: 18px !important;
+        margin-bottom: 2mm !important;
+    }
+    
+    .contact-item {
+        font-size: 9px !important;
+        margin-bottom: 1mm !important;
+    }
+    
+    .objective {
+        font-size: 9px !important;
+        padding: 2mm !important;
+        margin-top: 2mm !important;
+    }
+    
+    .main-content {
+        margin-top: 3mm !important;
+    }
+    
+    .content-grid {
+        gap: 4mm !important;
+    }
+    
+    .section {
+        page-break-inside: avoid !important;
+        margin-bottom: 2mm !important;
+        border-top-width: 1px !important;
+    }
+    
+    .section-title {
+        font-size: 11px !important;
+        margin-bottom: 2mm !important;
+        padding-bottom: 1mm !important;
+    }
+    
+    .education-item {
+        margin-bottom: 1.5mm !important;
+        padding: 1.5mm !important;
+    }
+    
+    .time-period {
+        font-size: 8px !important;
+        margin-bottom: 0.5mm !important;
+    }
+    
+    .institution {
+        font-size: 9px !important;
+        margin-bottom: 0.5mm !important;
+    }
+    
+    .detail {
+        font-size: 8px !important;
+    }
+    
+    .experience-item {
+        page-break-inside: avoid !important;
+        margin-bottom: 2mm !important;
+        padding: 2mm !important;
+    }
+    
+    .job-header h3 {
+        font-size: 10px !important;
+    }
+    
+    .company {
+        font-size: 8px !important;
+        margin: 0.5mm 0 !important;
+    }
+    
+    .period {
+        font-size: 7px !important;
+        padding: 0.5mm 1mm !important;
+    }
+    
+    .job-description {
+        font-size: 8px !important;
+        line-height: 1.2 !important;
+    }
+    
+    .skill-category {
+        padding: 1.5mm !important;
+        margin-bottom: 1.5mm !important;
+    }
+    
+    .skill-category h3 {
+        font-size: 9px !important;
+        margin-bottom: 1mm !important;
+    }
+    
+    .skill-tag {
+        padding: 0.5mm 1mm !important;
+        font-size: 7px !important;
+        gap: 1mm !important;
+    }
+    
+    .cert-list {
+        padding: 1.5mm !important;
+    }
+    
+    .cert-item {
+        font-size: 8px !important;
+        margin-bottom: 0.5mm !important;
+        padding: 0.5mm 0 !important;
+    }
+    
+    .evaluation-content {
+        padding: 2mm !important;
+    }
+    
+    .evaluation-content p {
+        font-size: 8px !important;
+        line-height: 1.2 !important;
+    }
+    
+    /* 隐藏交互按钮 */
+    button {
+        display: none !important;
+    }
+    
+    /* 确保内容不会溢出页面 */
+    .left-column, .right-column {
+        overflow: hidden !important;
+    }
+}
