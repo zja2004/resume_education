@@ -455,6 +455,8 @@ body {
         font-size: 8px !important;
         margin-bottom: 0.5mm !important;
         padding: 0.5mm 0 !important;
+        opacity: 1 !important;
+        transform: none !important;
     }
     
     .evaluation-content {
